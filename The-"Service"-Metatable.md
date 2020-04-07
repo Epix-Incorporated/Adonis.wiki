@@ -45,7 +45,7 @@ Waits for the event to fire once. Will return whatever arguments :Fire(...) sent
 Adonis has a number of custom events that can be used by plugins or Adonis itself. 
 
 Events List:
-```
+```Lua
 --// SERVER
 CommandRan(Player, Message, MatchedString, Args, CommandTable, CommandIndex, Success, Error, isSystem)
 CustomChat(Player, Message, Mode)
@@ -57,13 +57,15 @@ NetworkAdded(NetworkClient)
 NetworkRemoved(NetworkClient)
 LogAdded(LogType, Log, LogTable)
 
-ObjectAdded(Object) --// Currently Disabled
-ObjectRemoved(Object) --// Currently Disabled
-Output(Message, Type) --// LogService output; Currently Disabled
-ErrorMessage(Message, Trace, Script) --// LogService ErrorMessage; Currently Disabled
+--// Currently Disabled
+ObjectAdded(Object) 
+ObjectRemoved(Object)
+Output(Message, Type)
+ErrorMessage(Message, Trace, Script)
 
 --// CLIENT
-
+CharacterAdded()
+CharacterRemoving()
 ```
 
 Example:
