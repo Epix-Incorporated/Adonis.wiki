@@ -39,7 +39,8 @@ end
 ```
 
 In this example, we create a new command named "ExampleCommand" which can be ran using ":example" (Assuming the Prefix hasn't been changed)
-In the same way we can add commands, we can use the same method to remove or replace commands. Instead of creating an entirely new command named ExampleCommand, the following would remove the command ":ff" from the script and make it so the :kick command still exists but does nothing. For a full list of commands and their indexes, refer to the Commands.lua module in Server > Core > Commands
+
+In the same way we can add commands, we can use the same method to remove or alter commands. Instead of creating an entirely new command named ExampleCommand, the following would remove the command ":ff" from the script and make it so the :kick command still exists but does nothing. For a full list of commands and their indexes, refer to the Commands.lua module in Server > Core > Commands
 
 ```Lua
 return function()
