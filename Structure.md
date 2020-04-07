@@ -32,8 +32,8 @@ All dependencies of the client or server are contained within the respective "De
 ## Plugins
 The "Plugins" folders specific non-essential modules to be loaded. The server will automatically populate the client's Plugins folder if user defined client plugins are present in Loader > Config > Plugins
 
-# Main Scripts
-## Server
+## Main Scripts
+### Server
 Handles the server-side loading process.
-## Client
+### Client
 Handles the client-side loading process.
