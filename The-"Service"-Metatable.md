@@ -11,4 +11,10 @@ Note that ... implies user defined arguments that are not necessarily required t
 ### TrackTask(Name, Function, ...)
 Creates a new Adonis-tracked "task" thread. If Name starts with "Thread:" Adonis will create the task as a coroutine, otherwise TrackTask will yield until function completion. TrackTask will pass ... as arguments to the specified task function and will return the result.
 
+```Lua
+--// Add existing players in case some are already in the server
+for index,player in next,service.Players:GetPlayers() do
+	service.TrackTask("Thread: LoadPlayer ".. tostring(player.Name), server.Core.LoadExistingPlayer, player);
+end
+```
 ### EventTask(Name, Function)
