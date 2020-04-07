@@ -3,12 +3,12 @@ In Adonis, the "service" variable is a metatable containing many functions and v
 If an index is requested from the service table (eg. service.Players) it will first check if it contains the requested index. If it does not contain the requested index, the it will query game:GetService(index) and return the result instead. This offers a slightly quicker alternative to typing game:GetService() when getting a ROBLOX service. 
 
 
-## Special Functions & Variables
+# Special Functions & Variables
 The following is a list of functions and variables that can be found in the service metatable.
 
 Note that ... implies user defined arguments that are not necessarily required to use a function or used directly by the function. This is almost always arguments to be passed to a user defined function. 
 
-### TrackTask(Name, Function, ...)
+## TrackTask(Name, Function, ...)
 Creates a new Adonis-tracked "task" thread. If Name starts with "Thread:" Adonis will create the task as a coroutine, otherwise TrackTask will yield until function completion. TrackTask will pass ... as arguments to the specified task function and will return the result.
 
 ```Lua
@@ -44,7 +44,29 @@ Waits for the event to fire once. Will return whatever arguments :Fire(...) sent
 ### Adonis Events
 Adonis has a number of custom events that can be used by plugins or Adonis itself. 
 
+Events List:
+```
+--// SERVER
+CommandRan(Player, Message, MatchedString, Args, CommandTable, CommandIndex, Success, Error, isSystem)
+CustomChat(Player, Message, Mode)
+PlayerChatted(Player, Message)
+PlayerAdded(Player)
+PlayerRemoving(Player)
+CharacterAdded(Player)
+NetworkAdded(NetworkClient)
+NetworkRemoved(NetworkClient)
+LogAdded(LogType, Log, LogTable)
 
+ObjectAdded(Object) --// Currently Disabled
+ObjectRemoved(Object) --// Currently Disabled
+Output(Message, Type) --// LogService output; Currently Disabled
+ErrorMessage(Message, Trace, Script) --// LogService ErrorMessage; Currently Disabled
+
+--// CLIENT
+
+```
+
+Example:
 ```Lua
 --// Connect to the LogAdded event
 service.Events.LogAdded:Connect(function(LogType, Log, LogTable)
