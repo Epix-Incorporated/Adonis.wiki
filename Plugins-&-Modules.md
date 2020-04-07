@@ -17,10 +17,11 @@ Plugins have the same level of access as any of Adonis's "Core" modules. Because
 ## Example server plugin
 The following is an example server plugin
 
-`Lua
-server = nil -- Mutes warnings about unknown globals
+```Lua
+server = nil -- Mutes warnings about unknown globals; This isn't required; All globals will be replaced when the function runs anyway
 service = nil
 return function()
+        --// Add a new command to the Commands table at index "ExampleCommand"
 	server.Commands.ExampleCommand = {
 		Prefix = server.Settings.Prefix;	-- Prefix to use for command
 		Commands = {"example"};	-- Commands
@@ -34,4 +35,20 @@ return function()
 			print("Player supplied args[1] "..tostring(args[1]))
 		end
 	}
-end`
+end
+```
+
+In this example, we create a new command named "ExampleCommand" which can be ran using ":example" (Assuming the Prefix hasn't been changed)
+In the same way we can add commands, we can use the same method to remove or replace commands. Instead of creating an entirely new command named ExampleCommand, the following would remove the command ":ff" from the script and make it so the :kick command still exists but does nothing. For a full list of commands and their indexes, refer to the Commands.lua module in Server > Core > Commands
+
+```Lua
+return function()
+	--// Remove ForceField from the commands table
+	server.Commands.ForceField = nil;
+
+	--// Change the kick command to do nothing:
+	server.Commands.Kick.Function = function(plr, args)
+		print(plr.Name .." tried to kick someone")
+	end
+end
+```
