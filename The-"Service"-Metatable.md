@@ -55,7 +55,22 @@ Adonis has a number of custom events that can be used by plugins or Adonis itsel
 Events List:
 ```Lua
 --// SERVER
-CommandRan(Player, Message, MatchedString, Args, CommandTable, CommandIndex, Success, Error, isSystem)
+CommandRan(Player, Data) 
+--[[
+  Data is a table containing the following: 
+  {
+    Message = msg,     --// The full message the player chatted; Previously the "Message" param
+    Matched = matched, --// The :kick in :kick me (the MatchedString param previously (the command basically))
+    Args = args,       --// The command arguments (the me in :kick me)
+    Command = command, --// The command's data table (contains the function and all info about the command being ran)
+    Index = index,     --// The command's index in the command table
+    Success = success, --// Did the command run? Did it fail? Did it return anything for some reason? This will tell us..
+    Error = error,     --// If it failed, what was the error?
+    Options = opts,    --// The options ("opts" table) passed to Process.Command; Contains stuff like isSystem and CrossServer flags
+    PlayerData = pDat  --// Data about the player, such as Level, isAgent, isDonor, and the Player object itself
+  }
+--]]
+
 CustomChat(Player, Message, Mode)
 PlayerChatted(Player, Message)
 PlayerAdded(Player)
