@@ -1,5 +1,5 @@
-The user panel GUI can be used to quickly access certain things in Adonis, such as commands, as well as configure Adonis client or server settings.
-This wiki page will go over the different tabs within Adonis's user panel and what they do.
+The UserPanel GUI can be used to quickly access certain things in Adonis, such as commands, as well as configure Adonis client or server settings.
+This wiki page will go over the different tabs within Adonis's UserPanel GUI and what they do.
 
 # Info
 ![The info tab](https://deveros.net/img/infotab1.png)
@@ -38,7 +38,7 @@ This system is currently still in development and may see improvements in the ne
 # Client
 ![The client tab](https://deveros.net/img/clienttab1.png)
 
-You've likely noticed that the user panel in the screenshots here does not look like the default user panel. This is because Adonis supports multiple themes, my personal favorite being the Rounded theme (the one seen in these screenshots.) The default theme is named "Default" and is used for all UI development, and determines the default GUIs and UI modules used in the event the selected theme does not have the GUI being generated.
+You've likely noticed that the UserPanel GUI in the screenshots here does not look like the default UserPanel. This is because Adonis supports multiple themes, my personal favorite being the Rounded theme (the one seen in these screenshots.) The default theme is named "Default" and is used for all UI development, and determines the default GUIs and UI modules used in the event the selected theme does not have the GUI being generated.
 
 Users can choose what theme they would like to use by clicking the text next to the arrow pointing down next to the "Theme" listing.
 
@@ -57,4 +57,4 @@ Settings:
 
 This is where creators can control Adonis related server settings for their game while in-game instead of in studio. "Clear all saved settings" will clear any settings previously written to the datastore. This is especially useful if you encounter issues after changing a setting in-game or quickly want to revert to only what is set within the settings module. Anything with "Cannot change" next to it can only be changed in studio currently.
 
-If you ever change the prefix in-game and suddenly find yourself unable to open settings to fix it, running :adonissettings will open the user panel and focus the "Game" tab so you can fix any issues. The :adonissettings command will always use : as a prefix so you can't accidentally change it to something unusable. 
+If you ever change the prefix in-game and suddenly find yourself unable to open settings to fix it, running :adonissettings will open the UserPanel GUI and focus the "Game" tab so you can fix any issues. The :adonissettings command will always use : as a prefix so you can't accidentally change it to something unusable. 
