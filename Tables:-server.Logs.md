@@ -28,7 +28,7 @@ Fires service.Events.LogAdded:Fire(TabToType(LogTable), Log, LogTable)
 ## SaveCommandLogs ()
 Saves command logs to the datastore as "OldCommandLogs"
 
-### table: ListUpdaters
+# Table: ListUpdaters
 These are functions used by lists to update their contents when the user refreshes the list. 
 
 Here's the list updater for ChatLogs as an example:
