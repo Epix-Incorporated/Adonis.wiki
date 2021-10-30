@@ -95,7 +95,7 @@ Example:
 ```Lua
 --// Connect to the LogAdded event
 service.Events.LogAdded:Connect(function(LogType, Log, LogTable)
-	print("New "... LogType .." log: ".. Log.Text .. " - " .. Log.Desc)
+	print("New " .. LogType .." log: ".. Log.Text .. " - " .. Log.Desc)
 end)
 
 --// Wait for a log to be added
