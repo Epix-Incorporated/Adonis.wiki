@@ -10,6 +10,6 @@ Documentation is currently work-in-progress.
 https://github.com/Sceleratis/Adonis/blob/master/CONTRIBUTING.md
 
 ## Links
-### Adonis Loader: [https://www.roblox.com/library/2373505175/Adonis-Loader-BETA](https://www.roblox.com/library/2373505175/Adonis-Loader-BETA)
+### Adonis Loader: [https://www.roblox.com/library/7510622625/Adonis-Loader](https://www.roblox.com/library/7510622625/Adonis-Loader)
 
-### Adonis MainModule: [https://www.roblox.com/library/2373501710/Adonis-MainModule](https://www.roblox.com/library/2373501710/Adonis-MainModule)
+### Adonis MainModule: [https://www.roblox.com/library/7510592873/Adonis-MainModule](https://www.roblox.com/library/7510592873/Adonis-MainModule)
