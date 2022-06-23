@@ -1,5 +1,5 @@
 # File Structure
-The file structure of both Adonis's client and server can be broken down into four main parts:
+The internal file structure of both Adonis's client and server can be broken down into four main parts:
 
 ## Core
 This folder contains modules essential to the script's functionality. When Adonis starts, all modules within the core folder are loaded in a specific order. These modules must be loaded, in order, before the script can start doing anything. 
@@ -47,4 +47,4 @@ Adonis has three main tables that nearly all variables, functions, settings, obj
 The "server" and "client" variables are tables containing everything related to Adonis's functionality. This includes any tables, functions, and variables added by loaded modules.
 
 ## service
-The "service" metatable is a variable unique to Adonis and it's modules that provides many functions and services used throughout both the client and server. Within the service metatable are functions to handle anything from task creation and tracking to object deletion. If the index requested is not found within the service table, it will return a game service matching the index if it can (Specifically, it just returns game:GetService(index))
+The "service" metatable is a variable unique to Adonis and it's modules that provides many functions and services used throughout both the client and server. Within the service metatable are functions to handle anything from task creation and tracking to object deletion. If the index requested is not found within the service table, it will return a game service matching the index if it can. (Specifically, it just returns ``game:GetService(index)``.)
