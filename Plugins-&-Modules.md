@@ -6,8 +6,10 @@ Plugins are loaded without yielding and will be loaded only after all of the cor
 Developers can create custom modules for Adonis to load without needing to alter Adonis's MainModule. 
 Simply add modules to Adonis_Loader > Config > Plugins
 
-Server modules should have names starting with "Server:" or "Server-" 
-Client modules should have names starting with "Client:" or "Client-"
+👉 Server modules should have names starting with "Server:" or "Server-"
+
+👉 Client modules should have names starting with "Client:" or "Client-"
+
 Example: "Server: CustomChatHandler"
 
 The module's name will be used by Adonis to determine if the module is a client plugin or a server plugin. The modules will be loaded after the "Core" modules finish loading.
@@ -20,24 +22,32 @@ The following is an example server plugin
 ```Lua
 server, service = nil, nil -- Mutes warnings about unknown globals; This isn't required; All globals will be replaced when the function runs anyway
 return function()
-        --// Add a new command to the Commands table at index "ExampleCommand"
-	server.Commands.ExampleCommand = {
-		Prefix = server.Settings.Prefix;	-- Prefix to use for command
-		Commands = {"example"};	-- Commands
-		Args = {"arg1"};	-- Command arguments
-		Description = "Example command";	-- Command Description
-		Hidden = true; -- Is it hidden from the command list?
-		Fun = false;	-- Is it fun?
-		AdminLevel = "Players";	    -- Admin level or rank name
-		Function = function(plr: Player, args: {string})    -- Function to run for command
-			print("HELLO WORLD FROM AN EXAMPLE COMMAND :)")
-			print("Player supplied args[1] "..tostring(args[1]))
+        --// Add a new command to the Commands table at index "ExampleCommand1"
+	server.Commands.ExampleCommand1 = {								--// The index & table of the command
+		Prefix = server.Settings.Prefix;				--// The prefix the command will use, this is the ':' in ':ff me'
+		Commands = {"examplecommand1", "examplealias1", "examplealias2"};	--// A table containing the command strings (the things you chat in-game to run the command, the 'ff' in ':ff me')
+		Args = {"arg1", "arg2", "etc"};	--// Command arguments, these will be available in order as args[1], args[2], args[3], etc; This is the 'me' in ':ff me'
+		Description = "Example command";--// The description of the command
+		AdminLevel = 100; -- Moderators	--// The commands minimum admin level; This can also be a table containing specific levels rather than a minimum level: {124, 152, "HeadAdmins", etc};
+		--// Alternative option: AdminLevel = "Moderators";
+		Filter = true;									--// Should user supplied text passed to this command be filtered automatically? Use this if you plan to display a user-defined message to other players
+		Hidden = true;									--// Should this command be hidden from the command list?
+		Disabled = true;								--// Should this command be unusable?
+		NoStudio = false;								--// Should the command be blocked from being executed in a Studio environment?
+		Function = function(plr: Player, args: {string}, data: {})	--// The command's function; This is the actual code of the command which runs when you run the command
+			--// "plr" is the player running the command
+			--// "args" is a table containing command arguments supplied by the user
+			--// "data" is a table containing information related to the command and the player running it, such as data.PlayerData.Level (the player's admin level)
+			print("This is 'arg1':", args[1])
+			print("This is 'arg2':", args[2])
+			print("This is 'etc'(arg 3):", args[3])
+			error("this is an example error :o !")
 		end
 	}
 end
 ```
 
-In this example, we create a new command named "ExampleCommand" which can be ran using ":example" (Assuming the Prefix is set to ":" in loader settings).
+In this example, we create a new command named "ExampleCommand1" which can be ran using ":examplecommand1" (assuming the command prefix is set to ":" in loader settings).
 
 In the same way we can add commands, we can use the same method to remove or alter commands. Instead of creating an entirely new command named ExampleCommand, the following would remove the command ":ff" from the script and make it so the :kick command still exists but does nothing. 
 
@@ -52,4 +62,4 @@ return function()
 	end
 end
 ```
-If you wish to do this, refer to the appropriate commands module located under Server > Commands to view the internal index of a command. Alternatively, you may run ``:cmdinfo <command>`` in-game which will also display the command's index.
+If you wish to do this, refer to the appropriate commands module located under MainModule > Server > Commands to view the internal index of a command. Alternatively, you may run ``:cmdinfo <command>`` in-game which will also display the command's index.
