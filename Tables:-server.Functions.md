@@ -1,10 +1,10 @@
 Contains various server-specific miscellaneous functions.
 
-This page is currently incomplete. 
+**ℹ️ This page is currently incomplete.**
 
 ### PlayerFinders
 
-These are used when GetPlayers() is called to search for players based on the user's input.
+These are used when ``service.GetPlayers`` is called to search for players based on the user's input.
 The default built-in player finders (at the time of writing this) can be found below to be used as examples:
 
 ```Lua
