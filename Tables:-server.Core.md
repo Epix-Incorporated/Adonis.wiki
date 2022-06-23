@@ -19,10 +19,6 @@ DS_RESET_SALTS = {
 };
 ```
 
-## Panic (string: Reason)
-Enables panic mode. Currently, this is no longer used/useful. 
-
-
 ## DisconnectEvent ()
 Disconnects and destroys all events related to security and the RemoteEvent
 
