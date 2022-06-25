@@ -7,7 +7,7 @@ These are the following ways by which a command can be executed in Adonis by a u
 
 In all cases, the prefix (which is ``:`` by default for admin commands and ``!`` by default for player commands) _must_ be included at the start of each command for it to work.
 
-ℹ️ **Tip:** To run a command silently in the chat, either prepend it with "/e " (eg. "/e :kill scel") or enable chat command hiding in your [client settings](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#settings).
+ℹ️ **Tip:** To run a command silently in the chat, either prepend it with "/e " (eg. "/e :kill scel") or enable chat command hiding in your [client settings](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#client-settings).
 
 ## Player Selectors
 Commands that take players as their argument (eg. ``:kill``) will normally support either a singular player or a comma-separated list of player names.
@@ -61,12 +61,12 @@ The UserPanel GUI can be used to quickly access certain things in Adonis, such a
 This wiki page will go over the different tabs within Adonis's UserPanel GUI and what they do.
 
 ## Info
-![The info tab](https://deveros.net/img/infotab1.png)
+<img width="400" alt="screenshot" src="https://user-images.githubusercontent.com/81153405/175774689-99df8917-150b-458f-83b8-1d957b9bb030.png">
 
 The info tab shows you information about Adonis, and gives the user convenient buttons to perform actions such as opening the command list, viewing the changelog, viewing credits, getting the loader, or getting the system's source in the form of its MainModule. 
 
 ## Donate
-![The donation tab](https://deveros.net/img/donatetab1.png)
+<img width="400" alt="screenshot" src="https://user-images.githubusercontent.com/81153405/175774717-3a95fa3c-e29f-4c68-ae1a-86b159ee39fb.png">
 
 This is where users can donate to Adonis's development and control settings related to their donator perks. These perks can be disabled by the place owner in the settings module of the Loader. Donation perks are intended to be purely visual and should not impact gameplay. When users donate in your game, Roblox will give the place owner 10% of the sale.
 
@@ -93,7 +93,7 @@ It's important to note that the number of arguments is determined by the number 
 This system is currently still in development and may see improvements in the near future, such as manually defining in the alias string how arguments should be interpreted and matched to the command string. For now, you should not add argument indicators to the alias string. They should only be in the command string, and the order they appear is what currently determines the argument position they will be matched to in the chatted message. 
 
 ## Client
-![The client tab](https://deveros.net/img/clienttab1.png)
+<img width="400" alt="screenshot" src="https://user-images.githubusercontent.com/81153405/175774781-bdc2443c-ad92-45ad-99d1-195623bb2024.png">
 
 You've likely noticed that the UserPanel GUI in the screenshots here does not look like the default UserPanel. This is because Adonis supports multiple themes, my personal favorite being the Rounded theme (the one seen in these screenshots.) The default theme is named "Default" and is used for all UI development, and determines the default GUIs and UI modules used in the event the selected theme does not have the GUI being generated.
 
@@ -101,60 +101,155 @@ Users can choose what theme they would like to use by clicking the text next to 
 
 There are also a few other client-specific settings. It should be noted that these settings are user-specific and only affect the user's client. They are not game breaking and only seek to offer finer control over certain things if the user wishes to do so.
 
-### Settings:
-- **Keybinds** - Enables/Disables keybinds (if disabled, keybinds will no longer work until re-enabled)
-- **UI keep alive** - Determines whether or not Adonis should attempt to prevent the deletion of it's GUIs when the player respawns. 
-- **Particle effects** - Adonis contains a number of commands that involve particle effects, which for some users may be irritating or even performance impacting. All particle effects are local to each client and as such can be toggled using this setting
-- **Capes** - Like particle effects, capes (such as donor capes) are handled locally and can be disabled.
-- **Hide chat commands** - Whether Adonis commands that you run via the chat will automatically be hidden from other players.
-- **Console key** - This is the key that will open/close the command console (the bar that appears when you press the Quote key by default)
-- **Theme** - Allows you to select the UI theme you want to use. Changing this to "Game Theme" will use whatever theme is set in the Adonis settings module (in the Loader). This is used by default for all new users. 
+### Client Settings
+
+| Setting | Description |
+| --- | --- |
+| Keybinds | Enables/Disables keybinds (if disabled, keybinds will no longer work until re-enabled) |
+| UI Keep Alive | Determines whether or not Adonis should attempt to prevent the deletion of its GUIs when the player respawns. |
+| Particle Effects | Adonis contains a number of commands that involve particle effects, which for some users may be irritating or even performance impacting. All particle effects are local to each client and as such can be toggled using this setting. |
+| Capes | Like particle effects, capes (such as donor capes) are handled locally and can be disabled. |
+| Hide Chat Commands | Whether Adonis commands that you run via the chat will automatically be hidden from other players. |
+| Console Key | This is the key that will open/close the command console (the bar that appears when you press the Quote key by default). |
+| Theme | Allows you to select the UI theme you want to use. Changing this to "Game Theme" will use whatever theme is set in the Adonis settings module (in the Loader). This is used by default for all new users. |
 
 ## Game
-![The game tab](https://deveros.net/img/settingstab1.png)
+<img width="400" alt="screenshot" src="https://user-images.githubusercontent.com/81153405/175774809-b701f337-d5f6-41e2-99e1-6e2e5ce3ec39.png">
 
 This is where creators can control Adonis related server settings for their game while in-game instead of in studio. "Clear all saved settings" will clear any settings previously written to the datastore. This is especially useful if you encounter issues after changing a setting in-game or quickly want to revert to only what is set within the settings module. Anything with "Cannot change" next to it can only be changed in studio currently.
 
-If you ever change the prefix in-game and suddenly find yourself unable to open settings to fix it, running :adonissettings will open the UserPanel GUI and focus the "Game" tab so you can fix any issues. The :adonissettings command will always use : as a prefix so you can't accidentally change it to something unusable. 
+If you ever change the prefix in-game and suddenly find yourself unable to open settings to fix it, running :adonissettings will open the UserPanel GUI and focus the "Game" tab so you can fix any issues. The :adonissettings command will always use : as a prefix so you can't accidentally change it to something unusable.
 
 
-# Section 3: Adonis Feature Showcase
+# Section 3: UI Themes Showcase
+The following are the themes that come with Adonis by default:
+
+## Default
+
+| GUI | Screenshot |
+| --- | --- |
+| UserPanel | <img width=350 src="https://user-images.githubusercontent.com/81153405/175773465-dcc6d13f-e3a4-44ef-bfe2-ccf487fd210f.png"> |
+| HelpButton | <img width="44" src="https://user-images.githubusercontent.com/81153405/175773752-8cc3648d-0f29-4b13-8cc1-805dfd4d5df7.png"> |
+| Console | <img width="220" src="https://user-images.githubusercontent.com/81153405/175773663-cbfe3044-dabb-4c63-82f5-6ec1f4516239.png"> |
+| Notification | <img width="196" src="https://user-images.githubusercontent.com/81153405/175775723-0ca7ba15-dc61-4264-9004-e3b388348baa.png"> |
+| Message | <img width="521" src="https://user-images.githubusercontent.com/81153405/175773703-5ba1195e-e255-4af8-aca1-5c9e07fd29b4.png"> |
+| Hint | <img width="525" src="https://user-images.githubusercontent.com/81153405/175773721-4acf607b-eb67-4234-93b4-dbb8c61a1789.png"> |
+| Error | <img width="519" src="https://user-images.githubusercontent.com/81153405/175773781-b7c2208d-c8e2-4cfa-898b-0d92b71433df.png"> |
+
+## Rounded
+
+| GUI | Screenshot |
+| --- | --- |
+| UserPanel | <img width="350" src="https://user-images.githubusercontent.com/81153405/175773919-6ecbe89c-acb6-4280-a139-d54d28a885d1.png"> |
+| HelpButton | - |
+| Console | <img width="238" src="https://user-images.githubusercontent.com/81153405/175773995-b8ccdefa-61d1-4f79-866d-639e7d4d3ec2.png"> |
+| Notification | <img width="193" src="https://user-images.githubusercontent.com/81153405/175775603-312460af-29a2-472a-a3b6-c478da438018.png"> |
+| Message | - |
+| Hint | - |
+| Error | <img width="258" src="https://user-images.githubusercontent.com/81153405/175774017-74111fdc-a5d2-49bc-b5da-98008ee9a984.png"> |
+
+## Colorize
+Note: rainbow effects are animated.
+
+| GUI | Screenshot |
+| --- | --- |
+| UserPanel | <img width="350" src="https://user-images.githubusercontent.com/81153405/175774144-7c8d2c0d-3256-44ed-b6a1-42687087a742.png">
+| HelpButton | - |
+| Console | <img width="522" src="https://user-images.githubusercontent.com/81153405/175774386-656a40b8-f81f-4b98-bdca-45cbd45ecf0a.png"> |
+| Notification | <img width="195" src="https://user-images.githubusercontent.com/81153405/175775670-bcae0131-b4fc-4fda-8e69-15a52a14c500.png"> |
+| Message | <img width="521" src="https://user-images.githubusercontent.com/81153405/175774407-e8d40ce2-5963-4e2a-bee1-75afd72c745b.png"> |
+| Hint | <img width="521" src="https://user-images.githubusercontent.com/81153405/175774354-e1d69819-4a20-447b-8f7c-7ab72a9cca54.png"> |
+| Error | <img width="523" src="https://user-images.githubusercontent.com/81153405/175774427-0da92a0e-9d18-4f09-81bb-1eafd7017fe9.png"> |
+
+## BasicAdmin
+This theme only changes the announcement GUIs.
+
+| GUI | Screenshot |
+| --- | --- |
+| UserPanel | - |
+| HelpButton | - |
+| Console | - |
+| Notification | - |
+| Message | <img width="525" src="https://user-images.githubusercontent.com/81153405/175774486-aed9054b-1f81-49bb-a2e8-09d4859f41ac.png"> |
+| Hint | - |
+| Error | - |
+
+## Aero
+Made by [@Expertcoderz](https://github.com/Expertcoderz).
+
+| GUI | Screenshot |
+| --- | --- |
+| UserPanel | <img width="350" src="https://user-images.githubusercontent.com/81153405/175774543-a1a69274-8f68-43f7-908c-08e08f0c6721.png"> |
+| HelpButton | <img width="41" src="https://user-images.githubusercontent.com/81153405/175774556-38e53265-d3f6-4147-a508-811aaf7dc914.png"> |
+| Console | <img width="518" src="https://user-images.githubusercontent.com/81153405/175774568-fc38f1ee-cb58-46d4-8dd8-84433be01599.png"> |
+| Notification | <img width="154" src="https://user-images.githubusercontent.com/81153405/175775557-37640014-d50d-4bec-b247-444477703f8f.png"> |
+| Message | <img width="523" src="https://user-images.githubusercontent.com/81153405/175774591-e812123f-acef-41d9-a8fe-5c81a2e187e0.png"> |
+| Hint | <img width="521" src="https://user-images.githubusercontent.com/81153405/175774617-a3f05a0d-44fc-4a42-a406-4a44a6afbda8.png"> |
+| Error | <img width="520" src="https://user-images.githubusercontent.com/81153405/175774632-4b0d796f-4f81-4e3b-9f67-41cc1cb31f1c.png"> |
+
+## Unity
+Made by [@LolloDev5123](https://github.com/LolloDev5123).
+
+| GUI | Screenshot |
+| --- | --- |
+| UserPanel | <img width="350" src="https://user-images.githubusercontent.com/81153405/175774842-62dc2ab0-fd16-400e-88e6-3be7798e0196.png"> |
+| HelpButton | <img width="39" src="https://user-images.githubusercontent.com/81153405/175775010-3a10b195-4510-4867-ba47-5fd3c7eb50ec.png"> |
+| Console | <img width="525" src="https://user-images.githubusercontent.com/81153405/175775055-1963106c-ce2e-447c-8d3b-f8b666b005ed.png"> |
+| Notification | <img width="190" src="https://user-images.githubusercontent.com/81153405/175775530-2f28f377-0e79-4382-ad39-fb6c9fbd87cb.png"> |
+| Message | <img width="525" src="https://user-images.githubusercontent.com/81153405/175775085-c3511d8a-03c3-4a23-a0d8-4144ed20a417.png"> |
+| Hint | - |
+| Error | <img width="426" src="https://user-images.githubusercontent.com/81153405/175775153-4a8e5834-f479-4c58-a0e8-baf9205d7270.png"> |
+
+## Windows XP
+
+| GUI | Screenshot |
+| --- | --- |
+| UserPanel | <img width="350" src="https://user-images.githubusercontent.com/81153405/175775187-09e19512-18fc-440e-a3b2-9f43c3c3f211.png"> |
+| HelpButton | <img width="39" src="https://user-images.githubusercontent.com/81153405/175775216-abec62e7-0470-4c80-aebf-f0dfbcd5db70.png"> |
+| Console | <img width="225" src="https://user-images.githubusercontent.com/81153405/175775235-ed9d4bb3-5c4f-4146-a5ae-094fe401daae.png"> |
+| Notification | <img width="163" src="https://user-images.githubusercontent.com/81153405/175775484-454d062d-dd6a-4a32-abd7-c4fe031c2e5a.png"> |
+| Message | <img width="518" src="https://user-images.githubusercontent.com/81153405/175775274-736e7578-ec6a-4098-bd8d-3ae1fd727014.png"> |
+| Hint | <img width="522" src="https://user-images.githubusercontent.com/81153405/175775296-7bbb0486-b365-4ecb-a844-a7a74d4907c4.png"> |
+| Error | <img width="260" src="https://user-images.githubusercontent.com/81153405/175775314-50ce08b9-e174-40fe-87af-f83071492488.png"> |
+
+
+# Section 4: Adonis Features Showcase
 
 Here's a miscellaneous collection of some interesting features that many users of the Adonis admin system may not be aware of:
 
 ## 🚩 ``:teams``
 This is an interface that allows you to view, create, delete and join teams easily.
 
-![Screenshot](https://user-images.githubusercontent.com/81153405/175766290-50dee520-0017-4aa3-8177-6719fa5c159c.jpg)
+<img width=400 src="https://user-images.githubusercontent.com/81153405/175766290-50dee520-0017-4aa3-8177-6719fa5c159c.jpg">
 
 ## 🛠️ ``:tools`` - Inventory Monitor GUI
 This utility allows you to view and manage players' backpacks via a user-friendly realtime inventory monitoring interface. An alternative to manually running the ``:viewtools <player>``, ``:removetool <player> <tool name>`` and ``:removetools <player>`` commands.
 
-![Screenshot](https://user-images.githubusercontent.com/81153405/175766295-f281dc9c-be9a-4090-84b6-1bcee43ec47d.jpg)
+<img width=400 src="https://user-images.githubusercontent.com/81153405/175766295-f281dc9c-be9a-4090-84b6-1bcee43ec47d.jpg">
 
 ## 📂 ``:explorer``
 This is a built-in alternative to ``:dex`` which allows you to view and navigate the game's file structure as well as delete objects.
 
-![Screenshot](https://user-images.githubusercontent.com/81153405/175766293-f58e9569-73cd-4aab-8f09-42465ccd7f86.jpg)
+<img width=400 src="https://user-images.githubusercontent.com/81153405/175766293-f58e9569-73cd-4aab-8f09-42465ccd7f86.jpg">
 
 ## 📃 ``:players``
 Displays full a list of in-game players along with some live-updated info about the state of their characters; may be useful for moderators if your game has the regular player list GUI hidden.
 
-![Screenshot](https://user-images.githubusercontent.com/81153405/175766296-2bbc9344-06a9-41be-b25e-ed50957b8400.jpg)
+<img width=400 src="https://user-images.githubusercontent.com/81153405/175766296-2bbc9344-06a9-41be-b25e-ed50957b8400.jpg">
 
 ## 🔍 ``!profile <player>``
 Displays quite comprehensive information about a specific player.
 
 🛡️ Some details such as safechat status and the "Game" tab are hidden from non-admins for security reasons.
 
-![Screenshot](https://user-images.githubusercontent.com/81153405/175767046-72251caa-3b24-4547-9044-5cbb77d41aef.jpg)
+<img width=400 src="https://user-images.githubusercontent.com/81153405/175767046-72251caa-3b24-4547-9044-5cbb77d41aef.jpg">
 
 ## ℹ️ ``!serverinfo``
 Displays information about the current server.
 
 🛡️ Some details are hidden from non-admins for security reasons.
 
-![Screenshot](https://user-images.githubusercontent.com/81153405/175767132-0ad4fbc5-087b-4280-b73e-ade9d9bdf9a0.jpg)
+<img width=400 src="https://user-images.githubusercontent.com/81153405/175767132-0ad4fbc5-087b-4280-b73e-ade9d9bdf9a0.jpg">
 
 ## 🕵️ ``:incognito <player>``
 A powerful command that allows admins to hide themselves from other players in the server by vanishing from their player lists.
