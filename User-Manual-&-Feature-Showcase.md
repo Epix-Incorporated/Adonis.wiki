@@ -12,7 +12,7 @@ In all cases, the prefix (which is ``:`` by default for admin commands and ``!``
 ## Player Selectors
 Commands that take players as their argument (eg. ``:kill``) will normally support either a singular player or a comma-separated list of player names.
 
-Example: ``:god scel`` or ``:kill noob1,noob2``
+**Example:** ``:god scel`` or ``:kill noob1,noob2``
 
 Note that player names are not case-sensitive and may be partial, eg. "scel" for "Sceleratis".
 
@@ -34,16 +34,17 @@ To illustrate, using the ``others`` selector is essentially the same as doing ``
 
 **Example:** ``:explode -radius-10`` - explodes all players further than 10 studs from you.
 
-## Command Repetition
+## Batch Commands
 Multiple commands can be ran sequentially at a time by separating them using ``settings.BatchKey``, which defaults to ``|``.
 
 Additionally, you can insert timed delays using ``!wait <duration in seconds>``.
 
 **Example:** ``:ff me | :m Exploding everyone in 10 seconds! | !wait 10 | :explode all`` - gives you a forcefield and makes a message announcement, waits 10 seconds, then explodes everyone.
 
+## Repetition
 Admins/moderators by default have access to the ``:repeat <times> <delay>`` command, which easily allows a command to be ran in a loop.
 
-**Example:** ``:repeat 10 1 :sword me`` - will give you a sword once every 1 second, for 10 times.
+**Example:** ``:repeat 10 1 :sword me | :heal me`` - will give you a sword and heal yourself once every 1 second, for 10 times.
 
 ## Reference Commands
 - ``:cmds`` for a list of available commands
@@ -136,7 +137,7 @@ This is a built-in alternative to ``:dex`` which allows you to view and navigate
 
 ![Screenshot](https://user-images.githubusercontent.com/81153405/175766293-f58e9569-73cd-4aab-8f09-42465ccd7f86.jpg)
 
-## ``:players``
+## 📃 ``:players``
 Displays full a list of in-game players along with some live-updated info about the state of their characters; may be useful for moderators if your game has the regular player list GUI hidden.
 
 ![Screenshot](https://user-images.githubusercontent.com/81153405/175766296-2bbc9344-06a9-41be-b25e-ed50957b8400.jpg)
