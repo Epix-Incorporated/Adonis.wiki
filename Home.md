@@ -4,6 +4,8 @@ Adonis is a community-maintained server management and moderation system created
 
 👉 Refer to the side panel for specific sections/information.
 
+📘 **User Manual:** https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase
+
 Documentation is currently work-in-progress.
 
 ## ⭐ Contributing
