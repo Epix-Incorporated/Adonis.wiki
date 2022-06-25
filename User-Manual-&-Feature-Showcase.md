@@ -1,3 +1,11 @@
+# Contents
+1. [Command Usage Guide](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-1-command-usage-guide)
+2. [The "UserPanel" GUI](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-2-the-userpanel-gui)
+3. [UI Themes Showcase](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-3-ui-themes-showcase)
+4. [Adonis Features Showcase](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-4-adonis-features-showcase)
+
+<hr>
+
 # Section 1: Command Usage Guide
 ## Execution
 These are the following ways by which a command can be executed in Adonis by a user:
