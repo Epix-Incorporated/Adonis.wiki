@@ -209,6 +209,7 @@ Made by [@LolloDev5123](https://github.com/LolloDev5123).
 | Error | <img width="426" src="https://user-images.githubusercontent.com/81153405/175775153-4a8e5834-f479-4c58-a0e8-baf9205d7270.png"> |
 
 ## Windows XP
+Made by [@P3tray](https://github.com/P3tray).
 
 | GUI | Screenshot |
 | --- | --- |
