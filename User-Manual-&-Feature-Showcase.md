@@ -7,7 +7,7 @@ These are the following ways by which a command can be executed in Adonis by a u
 
 In all cases, the prefix (which is ``:`` by default for admin commands and ``!`` by default for player commands) _must_ be included at the start of each command for it to work.
 
-ℹ️ **Tip:** To run a command silently in the chat, either prepend it with "/e " (eg. "/e :kill scel") or enable chat command hiding in your [client settings](https://github.com/Sceleratis/Adonis/wiki/Usage-Guide-&-Feature-Showcase#settings).
+ℹ️ **Tip:** To run a command silently in the chat, either prepend it with "/e " (eg. "/e :kill scel") or enable chat command hiding in your [client settings](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#settings).
 
 ## Player Selectors
 Commands that take players as their argument (eg. ``:kill``) will normally support either a singular player or a comma-separated list of player names.
@@ -69,12 +69,10 @@ The info tab shows you information about Adonis, and gives the user convenient b
 
 This is where users can donate to Adonis's development and control settings related to their donator perks. These perks can be disabled by the place owner in the settings module of the Loader. Donation perks are intended to be purely visual and should not impact gameplay. When users donate in your game, Roblox will give the place owner 10% of the sale.
 
-
 ## Keybinds
 ![The keybinds tab](https://deveros.net/img/keybindtab1.png)
 
 The keybinds tab allows users to bind command strings to a specific key, so when they press that key it will execute the specified command.
-
 
 ## Aliases
 ![The alias tab](https://deveros.net/img/aliastab1.png)
