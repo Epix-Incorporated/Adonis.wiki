@@ -6,10 +6,20 @@
 
 <hr>
 
+<div align="center">
+
+## ℹ️ <b>Notice</b>
+
+<b>This manual is intended for regular users, moderators and admins, in ROBLOX games that have the Adonis system installed. For guidance on installing Adonis in your game as a developer, please refer to the [README](https://github.com/Sceleratis/Adonis/blob/master/README.md) file in the repository. For developer API documentation, navigate to the [other pages](https://github.com/Sceleratis/Adonis/wiki) on this wiki.</b>
+
+</div>
+
+<hr>
+
 # Section 1: Command Usage Guide
 ## Execution
 These are the following ways by which a command can be executed in Adonis by a user:
-- by chat (as long as ``settings.ChatCommands`` is enabled)
+- by chat (as long as chat commands have not been disabled)
 - by command console (default keybind for opening the console is ``'``; the console may be restricted or disabled according to settings)
 - by other interfaces such as ``:cmdbox``
 
@@ -43,7 +53,7 @@ To illustrate, using the ``others`` selector is essentially the same as doing ``
 **Example:** ``:explode -radius-10`` - explodes all players further than 10 studs from you.
 
 ## Batch Commands
-Multiple commands can be ran sequentially at a time by separating them using ``settings.BatchKey``, which defaults to ``|``.
+Multiple commands can be ran sequentially at a time by separating them using the batch key, which defaults to ``|``.
 
 Additionally, you can insert timed delays using ``!wait <duration in seconds>``.
 
@@ -61,7 +71,7 @@ Admins/moderators by default have access to the ``:repeat <times> <delay>`` comm
 - ``!materials`` for a list of material types
 - ``capes`` for a list of preset capes available to admins
 - ``musiclist`` for a list of preset audios
-- ``insertlist`` for a list of assets that can be inserted using ``:insert <name>`` (based on ``settings.InsertList``)
+- ``insertlist`` for a list of assets that can be inserted using ``:insert <name>`` (set by the developer in ``settings.InsertList``)
 
 
 # Section 2: The "UserPanel" GUI
