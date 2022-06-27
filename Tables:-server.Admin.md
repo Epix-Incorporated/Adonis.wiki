@@ -98,7 +98,7 @@ Checks if the given player is banned.
 Returns: true if banned
 
 
-## AddBan (Player (Object), Reason (String), doSave (Bool))
+## AddBan (Player (Object), Reason (String), doSave (Bool), moderator (Object))
 Bans Player with the given Reason and will save if doSave is true.
 
 
