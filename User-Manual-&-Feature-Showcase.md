@@ -73,6 +73,7 @@ Admins/moderators by default have access to the ``:repeat <times> <delay>`` comm
 - ``musiclist`` for a list of preset audios
 - ``insertlist`` for a list of assets that can be inserted using ``:insert <name>`` (set by the developer in ``settings.InsertList``)
 
+[Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
 # Section 2: The "UserPanel" GUI
 The UserPanel GUI can be used to quickly access certain things in Adonis, such as commands, as well as configure Adonis client or server settings.
@@ -138,6 +139,7 @@ This is where creators can control Adonis related server settings for their game
 
 If you ever change the prefix in-game and suddenly find yourself unable to open settings to fix it, running :adonissettings will open the UserPanel GUI and focus the "Game" tab so you can fix any issues. The :adonissettings command will always use : as a prefix so you can't accidentally change it to something unusable.
 
+[Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
 # Section 3: UI Themes Showcase
 The following are the themes that come with Adonis by default:
@@ -231,6 +233,7 @@ Made by [@P3tray](https://github.com/P3tray).
 | Hint | <img width="522" src="https://user-images.githubusercontent.com/81153405/175775296-7bbb0486-b365-4ecb-a844-a7a74d4907c4.png"> |
 | Error | <img width="260" src="https://user-images.githubusercontent.com/81153405/175775314-50ce08b9-e174-40fe-87af-f83071492488.png"> |
 
+[Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
 # Section 4: Adonis Features Showcase
 
@@ -272,6 +275,8 @@ Displays information about the current server.
 
 ## 🕵️ ``:incognito <player>``
 A powerful command that allows admins to hide themselves from other players in the server by vanishing from their player lists.
+
+[Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
 <hr>
 
