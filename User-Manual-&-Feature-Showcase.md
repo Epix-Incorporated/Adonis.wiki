@@ -2,7 +2,8 @@
 1. [Command Usage Guide](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-1-command-usage-guide)
 2. [The "UserPanel" GUI](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-2-the-userpanel-gui)
 3. [UI Themes Showcase](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-3-ui-themes-showcase)
-4. [Adonis Features Showcase](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-4-adonis-features-showcase)
+4. [Moderator's Guide]()
+5. [Adonis Features Showcase](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-4-adonis-features-showcase)
 
 <hr>
 
@@ -73,6 +74,8 @@ Admins/moderators by default have access to the ``:repeat <times> <delay>`` comm
 - ``musiclist`` for a list of preset audios
 - ``insertlist`` for a list of assets that can be inserted using ``:insert <name>`` (set by the developer in ``settings.InsertList``)
 
+<hr>
+
 [Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
 # Section 2: The "UserPanel" GUI
@@ -126,7 +129,7 @@ There are also a few other client-specific settings. It should be noted that the
 | --- | --- |
 | Keybinds | Enables/Disables keybinds (if disabled, keybinds will no longer work until re-enabled) |
 | UI Keep Alive | Determines whether or not Adonis should attempt to prevent the deletion of its GUIs when the player respawns. |
-| Particle Effects | Adonis contains a number of commands that involve particle effects, which for some users may be irritating or even performance impacting. All particle effects are local to each client and as such can be toggled using this setting. |
+| Particle Effects | Adonis contains a number of commands that involve particle effects, which for some users may be irritating or even performance-impacting. All particle effects are local to each client and as such can be toggled using this setting. |
 | Capes | Like particle effects, capes (such as donor capes) are handled locally and can be disabled. |
 | Hide Chat Commands | Whether Adonis commands that you run via the chat will automatically be hidden from other players. |
 | Console Key | This is the key that will open/close the command console (the bar that appears when you press the Quote key by default). |
@@ -138,6 +141,8 @@ There are also a few other client-specific settings. It should be noted that the
 This is where creators can control Adonis related server settings for their game while in-game instead of in studio. "Clear all saved settings" will clear any settings previously written to the datastore. This is especially useful if you encounter issues after changing a setting in-game or quickly want to revert to only what is set within the settings module. Anything with "Cannot change" next to it can only be changed in studio currently.
 
 If you ever change the prefix in-game and suddenly find yourself unable to open settings to fix it, running :adonissettings will open the UserPanel GUI and focus the "Game" tab so you can fix any issues. The :adonissettings command will always use : as a prefix so you can't accidentally change it to something unusable.
+
+<hr>
 
 [Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
@@ -233,9 +238,75 @@ Made by [@P3tray](https://github.com/P3tray).
 | Hint | <img width="522" src="https://user-images.githubusercontent.com/81153405/175775296-7bbb0486-b365-4ecb-a844-a7a74d4907c4.png"> |
 | Error | <img width="260" src="https://user-images.githubusercontent.com/81153405/175775314-50ce08b9-e174-40fe-87af-f83071492488.png"> |
 
+<hr>
+
 [Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
-# Section 4: Adonis Features Showcase
+# Section 4: Moderator's Guide
+
+This section serves as a basic reference for the moderation commands offered by Adonis.
+
+## General
+### ``:kick <player> <reason>``
+Disconnects the specified player from the server. If specified, the reason is shown to the player.
+
+## Warning Users
+### ``:warnings <player>``
+Displays the specified player's warning log.
+
+### ``:warn <player> <reason>``
+Gives the specified player a warning, upon which they will be notified with the reason.
+
+### ``:kickwarn <player> <reason>``
+Gives the specified player a warning and kicks them. The warning reason will be displayed in their kick message.
+
+### ``:removewarning <player> <reason>``
+Deletes the specified warning from the player's warning log.
+
+### ``:clearwarnings <player>``
+Clears the player's warning log.
+
+## Banning Users
+### ``:banlist``
+Displays a list of normal bans.
+
+### ``:timebanlist``
+Displays a list of time-banned users.
+
+### ``:trellobanlist/:sbl``
+Displays a list of users banned via Trello, if configured.
+
+### ``:ban/:serverban <player> <reason>``
+Bans the specified player from the current server. Note that they may still be able to join other servers.
+
+### ``:permban/:gameban <player> <reason>``
+Bans the specified player from _all_ game servers, for an indefinite amount of time. Enforced immediately, so if the user is in a server other than where the command is run, they will be kicked by the system.
+
+### ``:tempban/:timeban <player> <duration (s/m/h/d)> <reason>``
+Bans the specified player from _all_ game servers, for a specific amount of time. Enforced immediately.
+
+**Example:** ``:tempban Player1 3d`` - globally-bans Player1 for 3 days.
+
+### ``:trelloban <player> <reason>``
+Adds the specified player to the Trello ban list, if Trello integrations are configured for the game.
+
+ℹ️ **Tip:** The above commands support full usernames for the ``<player>`` argument, which means you can ban specific users who are not currently in your server.
+
+## Player Notes
+### ``:notes <player>``
+Displays a list of notes on the specified player.
+
+### ``:note <player> <note>``
+Sets a note on the specified player.
+
+## ``:removenote <player> <note>``
+Removes a note from a specified player. Specify ``all`` for ``<note>`` to clear all notes on that player.
+
+<hr>
+
+[Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
+
+# Section 5: Adonis Features Showcase
 
 Here's a miscellaneous collection of some interesting features that many users of the Adonis admin system may not be aware of:
 
