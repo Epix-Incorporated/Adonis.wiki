@@ -2,7 +2,7 @@
 1. [Command Usage Guide](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-1-command-usage-guide)
 2. [The "UserPanel" GUI](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-2-the-userpanel-gui)
 3. [UI Themes Showcase](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-3-ui-themes-showcase)
-4. [Moderator's Guide]()
+4. [Moderator's Reference](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-4-moderators-reference)
 5. [Adonis Features Showcase](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#section-4-adonis-features-showcase)
 
 <hr>
@@ -242,9 +242,9 @@ Made by [@P3tray](https://github.com/P3tray).
 
 [Return to Top](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#contents)
 
-# Section 4: Moderator's Guide
+# Section 4: Moderator's Reference
 
-This section serves as a basic reference for the moderation commands offered by Adonis.
+This section serves as a basic reference guide for the essential moderation commands offered by Adonis.
 
 ## General
 ### ``:kick <player> <reason>``
