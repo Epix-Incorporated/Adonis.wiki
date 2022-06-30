@@ -11,7 +11,7 @@
 
 ## ℹ️ <b>Notice</b>
 
-<b>This manual is intended for regular users, moderators and admins, in ROBLOX games that have the Adonis system installed. For guidance on installing Adonis in your game as a developer, please refer to the [README](https://github.com/Sceleratis/Adonis/blob/master/README.md) file in the repository. For developer API documentation, navigate to the [other pages](https://github.com/Sceleratis/Adonis/wiki) on this wiki.</b>
+<b>This manual is intended for regular users, moderators and admins in ROBLOX using the Adonis admin system. For guidance on installing Adonis in your game as a developer, please refer to the [README](https://github.com/Sceleratis/Adonis/blob/master/README.md) file in the repository. For developer API documentation, navigate to the [other pages](https://github.com/Sceleratis/Adonis/wiki) on this wiki.</b>
 
 </div>
 
@@ -70,9 +70,9 @@ Admins/moderators by default have access to the ``:repeat <times> <delay>`` comm
 - ``:cmdinfo <command>`` for detailed info about a specific command
 - ``!brickcolors`` for a list of valid BrickColors (can be used in some commands which take a brickcolor argument)
 - ``!materials`` for a list of material types
-- ``capes`` for a list of preset capes available to admins
-- ``musiclist`` for a list of preset audios
-- ``insertlist`` for a list of assets that can be inserted using ``:insert <name>`` (set by the developer in ``settings.InsertList``)
+- ``:capes`` for a list of preset capes available to admins
+- ``:musiclist`` for a list of preset audios
+- ``:insertlist`` for a list of assets that can be inserted using ``:insert <name>`` (set by the developer in ``settings.InsertList``)
 
 <hr>
 
