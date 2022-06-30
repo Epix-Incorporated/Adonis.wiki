@@ -11,7 +11,7 @@
 
 ## ℹ️ <b>Notice</b>
 
-<b>This manual is intended for regular users, moderators and admins in ROBLOX using the Adonis admin system. For guidance on installing Adonis in your game as a developer, please refer to the [README](https://github.com/Sceleratis/Adonis/blob/master/README.md) file in the repository. For developer API documentation, navigate to the [other pages](https://github.com/Sceleratis/Adonis/wiki) on this wiki.</b>
+<b>This manual is intended for regular users, moderators and admins in ROBLOX games using the Adonis admin system. For guidance on installing Adonis in your game as a developer, please refer to the [README](https://github.com/Sceleratis/Adonis/blob/master/README.md) file in the repository. For developer API documentation, navigate to the [other pages](https://github.com/Sceleratis/Adonis/wiki) on this wiki.</b>
 
 </div>
 
@@ -26,7 +26,7 @@ These are the following ways by which a command can be executed in Adonis by a u
 
 In all cases, the prefix (which is ``:`` by default for admin commands and ``!`` by default for player commands) _must_ be included at the start of each command for it to work.
 
-ℹ️ **Tip:** To run a command silently in the chat, either prepend it with "/e " (eg. "/e :kill scel") or enable chat command hiding in your [client settings](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#client-settings).
+ℹ️ **Tip:** To run a command silently in the chat (so that other players do not see it), either prepend it with "/e " (eg. "/e :kill scel") or enable chat command hiding in your [client settings](https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase#client-settings).
 
 ## Player Selectors
 Commands that take players as their argument (eg. ``:kill``) will normally support either a singular player or a comma-separated list of player names.
