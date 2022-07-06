@@ -8,6 +8,8 @@ Adonis is a community-maintained server management and moderation system created
 
 Documentation is currently work-in-progress.
 
+Documentation for the Adonis _G API can be found [here](https://github.com/Sceleratis/Adonis/discussions/603).
+
 ## ⭐ Contributing
 View the contribution guidelines and instructions [here](https://github.com/Sceleratis/Adonis/blob/master/CONTRIBUTING.md) if you'd like to contribute to the Adonis project.
 
