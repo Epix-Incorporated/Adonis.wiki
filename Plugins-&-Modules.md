@@ -34,7 +34,7 @@ return function()
 		Hidden = true;									--// Should this command be hidden from the command list?
 		Disabled = true;								--// Should this command be unusable?
 		NoStudio = false;								--// Should the command be blocked from being executed in a Studio environment?
-		CrossServerDenied = false;							--// If true, this command will not be usable via \:crossserver
+		CrossServerDenied = false;							--// If true, this command will not be usable via :crossserver
 		Function = function(plr: Player, args: {string}, data: {})	--// The command's function; This is the actual code of the command which runs when you run the command
 			--// "plr" is the player running the command
 			--// "args" is a table containing command arguments supplied by the user
