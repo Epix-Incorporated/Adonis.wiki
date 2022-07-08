@@ -25,21 +25,21 @@ return function(Vargs)
 	local service = Vargs.Service
 
         --// Add a new command to the Commands table at index "ExampleCommand1"
-	server.Commands.ExampleCommand1 = {								--// The index & table of the command
-		Prefix = server.Settings.Prefix;				--// The prefix the command will use, this is the ':' in ':ff me'
+	server.Commands.ExampleCommand1 = {						--// The index & table of the command
+		Prefix = server.Settings.Prefix;					--// The prefix the command will use, this is the ':' in ':ff me'
 		Commands = {"examplecommand1", "examplealias1", "examplealias2"};	--// A table containing the command strings (the things you chat in-game to run the command, the 'ff' in ':ff me')
-		Args = {"arg1", "arg2", "etc"};	--// Command arguments, these will be available in order as args[1], args[2], args[3], etc; This is the 'me' in ':ff me'
-		Description = "Example command";--// The description of the command
-		AdminLevel = 100; -- Moderators	--// The commands minimum admin level; This can also be a table containing specific levels rather than a minimum level: {124, 152, "HeadAdmins", etc};
+		Args = {"arg1", "arg2", "etc"};						--// Command arguments, these will be available in order as args[1], args[2], args[3], etc; This is the 'me' in ':ff me'
+		Description = "Example command";					--// The description of the command
+		AdminLevel = 100; -- Moderators						--// The command's minimum admin level; This can also be a table containing specific levels rather than a minimum level: {124, 152, "HeadAdmins", etc};
 		--// Alternative option: AdminLevel = "Moderators";
-		Filter = true;									--// Should user supplied text passed to this command be filtered automatically? Use this if you plan to display a user-defined message to other players
-		Fun = false;									--// Is this command considered as fun?
-		Hidden = true;									--// Should this command be hidden from the command list?
-		Disabled = true;								--// Should this command be unusable?
-		NoStudio = false;								--// Should this command be blocked from being executed in a Studio environment?
-		NonChattable = false;								--// Should this command be blocked from being executed via chat?
-		CrossServerDenied = false;							--// If true, this command will not be usable via :crossserver
-		Function = function(plr: Player, args: {string}, data: {})	--// The command's function; This is the actual code of the command which runs when you run the command
+		Filter = true;								--// Should user supplied text passed to this command be filtered automatically? Use this if you plan to display a user-defined message to other players
+		Fun = false;								--// Is this command considered as fun?
+		Hidden = true;								--// Should this command be hidden from the command list?
+		Disabled = true;							--// Should this command be unusable?
+		NoStudio = false;							--// Should this command be blocked from being executed in a Studio environment?
+		NonChattable = false;							--// Should this command be blocked from being executed via chat?
+		CrossServerDenied = false;						--// If true, this command will not be usable via :crossserver
+		Function = function(plr: Player, args: {string}, data: {})		--// The command's function; This is the actual code of the command which runs when you run the command
 			--// "plr" is the player running the command
 			--// "args" is a table containing command arguments supplied by the user
 			--// "data" is a table containing information related to the command and the player running it, such as data.PlayerData.Level (the player's admin level)
