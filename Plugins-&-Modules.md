@@ -20,8 +20,10 @@ Plugins have the same level of access as any of Adonis's "Core" modules. Because
 The following is an example server plugin
 
 ```Lua
-server, service = nil, nil -- Mutes warnings about unknown globals; This isn't required; All globals will be replaced when the function runs anyway
-return function()
+return function(Vargs)
+	local server = Vargs.Server
+	local service = Vargs.Service
+
         --// Add a new command to the Commands table at index "ExampleCommand1"
 	server.Commands.ExampleCommand1 = {								--// The index & table of the command
 		Prefix = server.Settings.Prefix;				--// The prefix the command will use, this is the ':' in ':ff me'
@@ -34,6 +36,7 @@ return function()
 		Hidden = true;									--// Should this command be hidden from the command list?
 		Disabled = true;								--// Should this command be unusable?
 		NoStudio = false;								--// Should the command be blocked from being executed in a Studio environment?
+		NonChattable = false;								--// Should the command be blocked from being executed via chat?
 		CrossServerDenied = false;							--// If true, this command will not be usable via :crossserver
 		Function = function(plr: Player, args: {string}, data: {})	--// The command's function; This is the actual code of the command which runs when you run the command
 			--// "plr" is the player running the command
