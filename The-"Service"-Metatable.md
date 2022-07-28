@@ -18,7 +18,7 @@ Creates a new Adonis-tracked "task" thread. If Name starts with "Thread:" Adonis
 
 ```Lua
 --// Add existing players in case some are already in the server
-for _, player in ipairs(service.Players:GetPlayers()) do
+for _, player in service.Players:GetPlayers() do
 	service.TrackTask("Thread: LoadPlayer "..tostring(player.Name), server.Core.LoadExistingPlayer, player);
 end
 ```
