@@ -199,7 +199,7 @@ Checks if 'PlayerData' has permission to use 'Command.' This is responsible for 
 Returns: true if allowed
 
 
-## SearchComamnds (Player (Object), Search (String))
+## SearchCommands (Player (Object), Search (String))
 Searches commands matching 'Search' that the player is allowed to run. This is mainly used by the console.
 
 Returns: Table containing matched commands
