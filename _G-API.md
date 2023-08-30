@@ -1,7 +1,5 @@
 # What is _G?
-The _G API is short for Global, which means it can be executed in any script (assuming you have the right settings enabled), kind of like a ModuleScript that can be used without having to call require.
-
-There currently is no (good) documentation on the API, so I decided to make some.
+The _G API is short for Global, which means it can be executed in any script (assuming you have the right settings enabled), similar to a ModuleScript that can be used without having to call require.
 
 ## Using the API
 ### Settings
@@ -19,9 +17,10 @@ For example,
 
 #### With _G.Access enabled:
 `Functions = _G.Adonis.Access("API Key", "Functions")` - Replace Functions with whatever functions you wish to access.
+
 For example,
 `local Admin = _G.Adonis.Access("TEST_KEY_SAMPLE", "Admin")`
-`Admin.AddAdmin(game:GetService("Players")["player_name"], 900)` would give Creator admin to the player called "the_name".
+`Admin.AddAdmin(game:GetService("Players")["player_name"], 900)` would give Creator admin to the player called "player_name".
 
 ## Functions
 These are all the functions you can use with _G.Adonis. They're pretty self explanatory:
