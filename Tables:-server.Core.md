@@ -31,15 +31,15 @@ Creates the RemoteEvent and RemoteFunction used for server-client communication.
 Updates the list of NetworkServer - Player connections
 
 
-## UpdateConnection (userdata: Player)
+## UpdateConnection (Player: userdata)
 Same as UpdateConnections but for a specific player.
 
 
-## GetNetworkClient (userdata: Player)
+## GetNetworkClient (Player: userdata)
 Returns the NetworkClient belonging to 'Player'
 
 
-## SetupEvent (userdata: Player)
+## SetupEvent (Player: userdata)
 Creates a new player-specific RemoteEvent to be used for client-server communication.
 Not currently used. 
 
@@ -48,11 +48,11 @@ Not currently used.
 Creates a client loader in ReplicatedFirst. Not currently used in favor of handling the client loading process via HookClient(Player)
 
 
-## HookClient (userdata: Player)
+## HookClient (Player: userdata)
 When a player joins this function is called and handles the process of preparing the client and parenting it to the player.
 
 
-## LoadClientLoader (userdata: Player)
+## LoadClientLoader (Player: userdata)
 Handles the loading of existing players at server startup.
 Calls Process.PlayerAdded(Player)
 
@@ -62,7 +62,7 @@ Places the client into StarterPlayerScripts.
 Not currently used in favor of HookClient
 
 
-## ExecutePermission (userdata: SourceScriptObject, string: Code, bool: isLocal)
+## ExecutePermission (SourceScriptObject: userdata, Code: string, isLocal: bool)
 Determines if the given script object 'SourceScriptObject' is allowed to run. 
 If 'Code' is provided it will be used as a pseudo-password.
 If 'isLocal' is true it will be treated as a LocalScript.
@@ -70,15 +70,15 @@ If 'isLocal' is true it will be treated as a LocalScript.
 Returns: if allowed, table containing Source, noCache, runLimit, number of Executions
 
 
-## GetScript (userdata: ScriptObject, string: Code)
+## GetScript (ScriptObject: userdata, Code: string)
 Returns the registered script object matching 'ScriptObject' or 'Code'
 
 
-## UnRegisterScript (userdata: ScriptObject)
+## UnRegisterScript (ScriptObject: userdata)
 Unregisters 'ScriptObject' for execution.
 
 
-## RegisterScript (table: Data)
+## RegisterScript (Data: table)
 Registers Data.Script as being allowed to execute along with it's related information.
 
 
@@ -86,32 +86,32 @@ Registers Data.Script as being allowed to execute along with it's related inform
 Returns a new loadstring module. 
 
 
-## Bytecode (string: LuaCode)
+## Bytecode (LuaCode: string)
 Converts 'LuaCode' into bytecode and returns the result. This is used before sending any code to run to the client.
 
 
-## NewScript (string: Class, string: Source, bool: AllowCodes, bool: NoCache, int: RunLimit)
+## NewScript (Class: string, Source: string, AllowCodes: bool, NoCache: bool, RunLimit: int)
 Creates, registers, and returns a new script of class  'Class' 
 
 
-## SavePlayer (userdata: Player, table: Data)
+## SavePlayer (Player: userdata, Data: table)
 Updates Player's data (in Core.PlayerData) do 'Data'
 
 
-## DefaultPlayerData (userdata: Player)
+## DefaultPlayerData (Player: userdata)
 Returns the default player data for 'Player'
 
 
-## GetPlayer (userdata: Player)
+## GetPlayer (Player: userdata)
 Returns the PlayerData for 'Player'
 Also updates the PlayerData cache and will retrieve data from the datastore if not already cached. 
 
 
-## ClearPlayer (userdata: Player)
+## ClearPlayer (Player: userdata)
 Clears data related to a player, resetting it to the default values. 
 
 
-## SavePlayerData (userdata: Player, (opt)table: CustomData)
+## SavePlayerData (Player: userdata, CustomData: (opt)table)
 Save's data for 'Player' to the datastore.
 
 
@@ -123,7 +123,7 @@ Saves all player data.
 Returns the DataStore.
 
 
-## DataStoreEncode (string: Key)
+## DataStoreEncode (Key: string)
 Returns the salted, encrypted, Base64 encoded version of a given key to be used in the datastore.
 
 
@@ -131,32 +131,32 @@ Returns the salted, encrypted, Base64 encoded version of a given key to be used 
 Calls Core.SetData(...)
 
 
-## RemoveData (string: Key)
+## RemoveData (Key: string)
 Removes 'Key' and related data from the datastore.
 
 
-## SetData (string: Key, Value)
+## SetData (Key: string, Value)
 Sets 'Key' to 'Value' in the datastore cache & datastore (when the datastore is updated)
 
 
-## UpdateData (string: Key, function: Function)
+## UpdateData (Key: string, Function: function)
 Calls UpdateAsync for the given 'Key' with 'Function'
 
 
-## GetData (string: Key)
+## GetData (Key: string)
 Returns data related to 'Key' from the DataCache/datastore
 
 
-## IndexPathToTable (string,table: TableAncestry)
+## IndexPathToTable (string,TableAncestry: table)
 Attempts to find the given table based on the path provided.
 Returns: foundTable, foundTableIndex
 
 
-## DoSave(table: Data)
+## DoSave(Data: table)
 Saves settings or tables to the datastore based on information provided in 'Data'
 
 
-## LoadData (string: Key, table: Data)
+## LoadData (Key: string, Data: table)
 Loads saved settings, tables, etc.
 
 
