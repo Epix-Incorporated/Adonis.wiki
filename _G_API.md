@@ -1,5 +1,5 @@
 # First of all, what is the _G API? 
-The _G API is an API which allows scripts to interact globally. This means any server script can access certain Adonis events using _G.
+The _G API is an API which allows scripts to interact globally. Adonis uses this to create select functions that can be interacted with by any server script, meaning any server script can access certain Adonis events using _G.Adonis.
 
 ## Using the API
 ### Settings
@@ -23,8 +23,8 @@ For example,
 
 For example,
 
-* `local Admin = _G.Adonis.Access("TEST_KEY_SAMPLE", "Admin")`
-* `Admin.AddAdmin(game:GetService("Players")["player_name"], 900)` would give Creator admin to the player called "the_name".
+* `local AdminAccess = _G.Adonis.Access("TEST_KEY_SAMPLE", "Admin")`
+* `AdminAccess.AddAdmin(game:GetService("Players")["epix_agent"], 900)` would give Creator admin to the player called "epix_agent".
 
 ## Functions
 These are all the functions you can use with _G.Adonis. Most of them are self-explanatory.
