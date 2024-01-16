@@ -1,5 +1,5 @@
 # First of all, what is the _G API? 
-The _G API is short for Global, which means it can be executed in any script (assuming you have the right settings enabled).
+The _G API is an API which allows scripts to interact globally. This means any server script can access certain Adonis events using _G.
 
 ## Using the API
 ### Settings
