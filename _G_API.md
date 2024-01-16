@@ -23,19 +23,19 @@ For example,
 
 ## Functions
 These are all the functions you can use with _G.Adonis. Most of them are self-explanatory.
-IsAdmin
-IsBanned
-IsMuted
-CheckDonor
-GetLevel
-SetLighting 
-SetPlayerLighting
-NewParticle
-RemoveParticle
-NewLocal
-MakeLocal
-MoveLocal
-RemoveLocal
-Hint
-Message 
-RunCommandAsNonAdmin
+* IsAdmin
+* IsBanned
+* IsMuted
+* CheckDonor
+* GetLevel
+* SetLighting 
+* SetPlayerLighting
+* NewParticle
+* RemoveParticle
+* NewLocal
+* MakeLocal
+* MoveLocal
+* RemoveLocal
+* Hint
+* Message 
+* RunCommandAsNonAdmin
