@@ -3,6 +3,8 @@
 * [_G API](https://github.com/Epix-Incorporated/Adonis/wiki/G-API)
 * [Plugins and Modules](https://github.com/Epix-Incorporated/Adonis/wiki/Plugins-&-Modules)
 * [Structure](https://github.com/Epix-Incorporated/Adonis/wiki/Structure)
+## Guides
+* [Creating a theme](https://github.com/Epix-Incorporated/Adonis/wiki/Guide:-Creating-a-theme)
 ## Tables
 * [The "Service" Metatable](https://github.com/Epix-Incorporated/Adonis/wiki/The-%22Service%22-Metatable)
 * [server.Admin](https://github.com/Epix-Incorporated/Adonis/wiki/Tables:-server.Admin)
