@@ -1,7 +1,7 @@
 '''First of all, what is the _G API?'''
 The '''_G API''' is an API which allows scripts to interact globally. Adonis uses this to create select functions that can be interacted with by any server script, meaning any server script can access certain Adonis events using _G.Adonis.
 
-== Using the API ===
+== Using the API ==
 === Settings ===
 To start, you need to have the appropriate settings enabled.
 
@@ -10,7 +10,7 @@ To start, you need to have the appropriate settings enabled.
 * <code>settings.G_Access_Key = "Example_Key"</code> This can be used to set an access key if the above setting is set to true. Example_Key is excluded and will not work.
 * <code>settings.G_Access_Perms = "Read"</code> This controls what permissions other scripts have over the _G API, read or write.
 
-=== Usage in scripts ====
+=== Usage in scripts ===
 ==== With _G.Access disabled: ====
 * <code>_G.Adonis.Function(Input, Player(s))</code>
 
