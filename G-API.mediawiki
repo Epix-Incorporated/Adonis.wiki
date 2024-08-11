@@ -29,11 +29,11 @@ For example,
 == Functions ==
 These are all the functions you can use with _G.Adonis. Most of them are self-explanatory.
 {| style="border: 1px solid {{{border|gray}}}; background-color: {{{color|#fdffe7}}};"
-|rowspan="2" style="vertical-align:middle;" | {{#ifeq:{{{2}}}|alt|[[File:Reviewer Barnstar Hires.png|100px]]|[[File:Barnstar-RTFM.png|100px]]}}
-|rowspan="2" |
-|style="font-size: x-large; padding: 0; vertical-align: middle; height: 1.1em;" | '''The Reviewer Barnstar'''
+|rowspan="2" style="vertical-align:middle;" | Msg1
+|rowspan="2" | Msg2
+|style="font-size: x-large; padding: 0; vertical-align: middle; height: 1.1em;" | Msg3
 |-
-|style="vertical-align: middle; border-top: 1px solid gray;" | {{{1}}}
+|style="vertical-align: middle; border-top: 1px solid gray;" | Msg4
 |}
 <noinclude>
 {{Barnstar documentation
