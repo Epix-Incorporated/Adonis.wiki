@@ -11,14 +11,14 @@ To start, you need to have the appropriate settings enabled.
 * <code>settings.G_Access_Perms = "Read"</code> This controls what permissions other scripts have over the _G API, read or write.
 
 === Usage in scripts ===
-==== With _G.Access disabled: ====
+==== With _G.Access disabled ====
 * <code>_G.Adonis.Function(Input, Player(s))</code>
 
 For example,
 
 <code>_G.Adonis.Hint("Message", game.Players:GetPlayers())</code> would create a hint for all players with the word "Message".
 
-==== With _G.Access enabled: ====
+==== With _G.Access enabled ====
 * <code>Functions = _G.Adonis.Access("API Key", "Functions")</code> - Replace Functions with whatever functions you wish to access.
 
 For example,
