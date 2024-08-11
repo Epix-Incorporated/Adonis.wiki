@@ -35,13 +35,7 @@ These are all the functions you can use with _G.Adonis. Most of them are self-ex
 |-
 |style="vertical-align: middle; border-top: 1px solid gray;" | Msg4
 |}
-<noinclude>
-{{Barnstar documentation
-|alt = yes
-|for = The Reviewer Barnstar is awarded to users who diligently review new or newly improved articles for errors/mistakes.
 
-Not to be confused with the (defunct) [[Template:The Reviewer's Barnstar|Reviewer's Barnstar]].
-}}
 * CheckAdmin / IsAdmin
 > Checks if a player... is an admin. Obviously.
 Usage: <code>_G.Adonis.CheckAdmin(player)</code>
