@@ -5,7 +5,7 @@ The '''_G API''' is an API which allows scripts to interact globally. Adonis use
 === Settings ===
 To start, you need to have the appropriate settings enabled.
 
-* <syntaxhighlight lang="lua">settings.G_API = true</syntaxhighlight> This needs to be set to true so that the _G.Adonis API can be used.
+* <code>settings.G_API = true</code> This needs to be set to true so that the _G.Adonis API can be used.
 * <code>settings.G_Access = false</code> This is optional for security, can be left false if you want. This controls whether scripts need an access key to use _G.Adonis.
 * <code>settings.G_Access_Key = "Example_Key"</code> This can be used to set an access key if the above setting is set to true. Example_Key is excluded and will not work.
 * <code>settings.G_Access_Perms = "Read"</code> This controls what permissions other scripts have over the _G API, read or write.
@@ -44,49 +44,49 @@ Not to be confused with the (defunct) [[Template:The Reviewer's Barnstar|Reviewe
 }}
 * CheckAdmin / IsAdmin
 > Checks if a player... is an admin. Obviously.
-Usage: `_G.Adonis.CheckAdmin(player)`
+Usage: <code>_G.Adonis.CheckAdmin(player)</code>
 * CheckBan / IsBanned
 > Checks if a player is banned.
-Usage: `_G.Adonis.CheckBan(player)`
+Usage: <code>_G.Adonis.CheckBan(player)</code>
 * IsMuted
 > Checks if a player is muted.
-Usage: `_G.Adonis.IsMuted(player)`
+Usage: <code>_G.Adonis.IsMuted(player)</code>
 * CheckDonor
 > Checks if a player is a donor.
-Usage: `_G.Adonis.CheckDonor(player)`
+Usage: <code>_G.Adonis.CheckDonor(player)</code>
 * GetLevel
 > Gets the player's admin level.
-Usage: `_G.Adonis.GetLevel(player)`
+Usage: <code>_G.Adonis.GetLevel(player)</code>
 * SetLighting 
 > Sets the game lighting.
-Usage: `_G.Adonis.SetLighting(property, value)`
+Usage: <code>_G.Adonis.SetLighting(property, value)</code>
 * SetPlayerLighting
 > Sets the lighting for an individual player.
-Usage: `_G.Adonis.SetLighting(player, property, value)`
+Usage: <code>_G.Adonis.SetLighting(player, property, value)</code>
 * NewParticle
 > Creates a new particle effect on a player.
-Usage: `_G.Adonis.NewParticle(player, particleType, properties)`
+Usage: <code>_G.Adonis.NewParticle(player, particleType, properties)</code>
 * RemoveParticle
 > Removes a particle effect from a player.
-Usage: `_G.Adonis.NewParticle(player, particleName)`
+Usage: <code>_G.Adonis.NewParticle(player, particleName)</code>
 * NewLocal
 > Removes a particle effect from a player.
-Usage: `_G.Adonis.NewLocal(player, class, properties, parent)`
+Usage: <code>_G.Adonis.NewLocal(player, class, properties, parent)</code>
 * MakeLocal
 > Makes an object local.
-Usage: `_G.Adonis.MakeLocal(player, object, parent, isClone)`
+Usage: <code>_G.Adonis.MakeLocal(player, object, parent, isClone)</code>
 * MoveLocal
 > Moves a local object from one player to another.
-Usage: `_G.Adonis.MoveLocal(player, object, parent, newParent)`
+Usage: <code>_G.Adonis.MoveLocal(player, object, parent, newParent)</code>
 * RemoveLocal
 > Removes a local object.
-Usage: `_G.Adonis.RemoveLocal(player, object, parent, shouldMatch)`
+Usage: <code>_G.Adonis.RemoveLocal(player, object, parent, shouldMatch)</code>
 * Hint
 > Makes a hint.
-Usage: `_G.Adonis.Hint(message, players, duration, title, image)`
+Usage: <code>_G.Adonis.Hint(message, players, duration, title, image)</code>
 * Message 
 > Makes a big message.
-Usage: `_G.Adonis.Message(sender, title, message, image, players, scroll, duration)`
+Usage: <code>_G.Adonis.Message(sender, title, message, image, players, scroll, duration)</code>
 * RunCommandAsNonAdmin
 > Runs a command as if the player was a non-admin
-Usage: `_G.Adonis.RunCommandAsNonAdmin(command, plr, ...)`
+Usage: <code>_G.Adonis.RunCommandAsNonAdmin(command, plr, ...)</code>
