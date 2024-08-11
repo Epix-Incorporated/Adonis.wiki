@@ -29,29 +29,21 @@ For example,
 == Functions ==
 These are all the functions you can use with _G.Adonis. Most of them are self-explanatory.
 {| style="border: 1px solid {{{border|gray}}}; background-color: {{{color|#fdffe7}}};"
-|rowspan="2" style="vertical-align:middle;" | Msg1
-|rowspan="2" | Msg2
-|style="font-size: x-large; padding: 0; vertical-align: middle; height: 1.1em;" | Msg3
+|rowspan="2" style="vertical-align:middle;" | Function
+|rowspan="2" | Description
+|style="font-size: x-large; padding: 0; vertical-align: middle; height: 1.1em;" | Usage
 |-
 |style="vertical-align: middle; border-top: 1px solid gray;" | Msg4
 |-
-|a
-|b
-|c
-|d
+|CheckAdmin / IsAdmin
+|Checks if a player... is an admin. Obviously.
+|<code>_G.Adonis.CheckAdmin(player)</code>
 |-
-|e
-|f
-|g
-|h
+|CheckBan / IsBanned
+|Checks if a player is banned.
+|<code>_G.Adonis.CheckBan(player)</code>
 |}
 
-* CheckAdmin / IsAdmin
-> Checks if a player... is an admin. Obviously.
-Usage: <code>_G.Adonis.CheckAdmin(player)</code>
-* CheckBan / IsBanned
-> Checks if a player is banned.
-Usage: <code>_G.Adonis.CheckBan(player)</code>
 * IsMuted
 > Checks if a player is muted.
 Usage: <code>_G.Adonis.IsMuted(player)</code>
