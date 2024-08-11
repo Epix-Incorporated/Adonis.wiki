@@ -5,7 +5,7 @@ The '''_G API''' is an API which allows scripts to interact globally. Adonis use
 === Settings ===
 To start, you need to have the appropriate settings enabled.
 
-* <code>settings.G_API = true</code> This needs to be set to true so that the _G.Adonis API can be used.
+* <syntaxhighlight lang="lua">settings.G_API = true</syntaxhighlight> This needs to be set to true so that the _G.Adonis API can be used.
 * <code>settings.G_Access = false</code> This is optional for security, can be left false if you want. This controls whether scripts need an access key to use _G.Adonis.
 * <code>settings.G_Access_Key = "Example_Key"</code> This can be used to set an access key if the above setting is set to true. Example_Key is excluded and will not work.
 * <code>settings.G_Access_Perms = "Read"</code> This controls what permissions other scripts have over the _G API, read or write.
@@ -28,6 +28,20 @@ For example,
 
 == Functions ==
 These are all the functions you can use with _G.Adonis. Most of them are self-explanatory.
+{| style="border: 1px solid {{{border|gray}}}; background-color: {{{color|#fdffe7}}};"
+|rowspan="2" style="vertical-align:middle;" | {{#ifeq:{{{2}}}|alt|[[File:Reviewer Barnstar Hires.png|100px]]|[[File:Barnstar-RTFM.png|100px]]}}
+|rowspan="2" |
+|style="font-size: x-large; padding: 0; vertical-align: middle; height: 1.1em;" | '''The Reviewer Barnstar'''
+|-
+|style="vertical-align: middle; border-top: 1px solid gray;" | {{{1}}}
+|}
+<noinclude>
+{{Barnstar documentation
+|alt = yes
+|for = The Reviewer Barnstar is awarded to users who diligently review new or newly improved articles for errors/mistakes.
+
+Not to be confused with the (defunct) [[Template:The Reviewer's Barnstar|Reviewer's Barnstar]].
+}}
 * CheckAdmin / IsAdmin
 > Checks if a player... is an admin. Obviously.
 Usage: `_G.Adonis.CheckAdmin(player)`
