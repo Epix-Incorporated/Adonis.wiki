@@ -1,5 +1,5 @@
-= First of all, what is the _G API? =
-The _G API is an API which allows scripts to interact globally. Adonis uses this to create select functions that can be interacted with by any server script, meaning any server script can access certain Adonis events using _G.Adonis.
+'''First of all, what is the _G API?'''
+The '''_G API''' is an API which allows scripts to interact globally. Adonis uses this to create select functions that can be interacted with by any server script, meaning any server script can access certain Adonis events using _G.Adonis.
 
 == Using the API ===
 === Settings ===
