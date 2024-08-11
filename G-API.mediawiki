@@ -34,6 +34,16 @@ These are all the functions you can use with _G.Adonis. Most of them are self-ex
 |style="font-size: x-large; padding: 0; vertical-align: middle; height: 1.1em;" | Msg3
 |-
 |style="vertical-align: middle; border-top: 1px solid gray;" | Msg4
+|-
+|a
+|b
+|c
+|d
+|-
+|e
+|f
+|g
+|h
 |}
 
 * CheckAdmin / IsAdmin
