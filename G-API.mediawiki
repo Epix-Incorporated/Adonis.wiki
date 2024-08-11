@@ -42,47 +42,60 @@ These are all the functions you can use with _G.Adonis. Most of them are self-ex
 |CheckBan / IsBanned
 |Checks if a player is banned.
 |<code>_G.Adonis.CheckBan(player)</code>
+|-
+|IsMuted
+|Checks if a player is muted.
+|<code>_G.Adonis.IsMuted(player)</code>
+|-
+|CheckDonor
+|Checks if a player is a donor.
+|<code>_G.Adonis.CheckDonor(player)</code>
+|-
+|GetLevel
+|Gets the player's admin level.
+|<code>_G.Adonis.GetLevel(player)</code>
+|-
+|SetLighting
+|Sets the game lighting.
+|<code>_G.Adonis.SetLighting(property, value)</code>
+|-
+|SetPlayerLighting
+|Sets the lighting for an individual player.
+|<code>_G.Adonis.SetLighting(player, property, value)</code>
+|-
+|NewParticle
+|Creates a new particle effect on a player.
+|<code>_G.Adonis.NewParticle(player, particleType, properties)</code>
+|-
+|RemoveParticle
+|Removes a particle effect from a player.
+|<code>_G.Adonis.NewParticle(player, particleName)</code>
+|-
+|NewLocal
+|Removes a particle effect from a player.
+|<code>_G.Adonis.NewLocal(player, class, properties, parent)</code>
+|-
+|MakeLocal
+|Makes an object local.
+|<code>_G.Adonis.MakeLocal(player, object, parent, isClone)</code>
+|-
+|MoveLocal
+|Moves a local object from one player to another.
+|<code>_G.Adonis.MoveLocal(player, object, parent, newParent)</code>
+|-
+|RemoveLocal
+|Removes a local object.
+|<code>_G.Adonis.RemoveLocal(player, object, parent, shouldMatch)</code>
+|-
+|Hint
+|Makes a hint.
+|<code>_G.Adonis.Hint(message, players, duration, title, image)</code>
+|-
+|Message
+|Makes a big message.
+|<code>_G.Adonis.Message(sender, title, message, image, players, scroll, duration)</code>
+|-
+|RunCommandAsNonAdmin
+|Runs a command as if the player was a non-admin
+|<code>_G.Adonis.RunCommandAsNonAdmin(command, plr, ...)</code>
 |}
-
-* IsMuted
-> Checks if a player is muted.
-Usage: <code>_G.Adonis.IsMuted(player)</code>
-* CheckDonor
-> Checks if a player is a donor.
-Usage: <code>_G.Adonis.CheckDonor(player)</code>
-* GetLevel
-> Gets the player's admin level.
-Usage: <code>_G.Adonis.GetLevel(player)</code>
-* SetLighting 
-> Sets the game lighting.
-Usage: <code>_G.Adonis.SetLighting(property, value)</code>
-* SetPlayerLighting
-> Sets the lighting for an individual player.
-Usage: <code>_G.Adonis.SetLighting(player, property, value)</code>
-* NewParticle
-> Creates a new particle effect on a player.
-Usage: <code>_G.Adonis.NewParticle(player, particleType, properties)</code>
-* RemoveParticle
-> Removes a particle effect from a player.
-Usage: <code>_G.Adonis.NewParticle(player, particleName)</code>
-* NewLocal
-> Removes a particle effect from a player.
-Usage: <code>_G.Adonis.NewLocal(player, class, properties, parent)</code>
-* MakeLocal
-> Makes an object local.
-Usage: <code>_G.Adonis.MakeLocal(player, object, parent, isClone)</code>
-* MoveLocal
-> Moves a local object from one player to another.
-Usage: <code>_G.Adonis.MoveLocal(player, object, parent, newParent)</code>
-* RemoveLocal
-> Removes a local object.
-Usage: <code>_G.Adonis.RemoveLocal(player, object, parent, shouldMatch)</code>
-* Hint
-> Makes a hint.
-Usage: <code>_G.Adonis.Hint(message, players, duration, title, image)</code>
-* Message 
-> Makes a big message.
-Usage: <code>_G.Adonis.Message(sender, title, message, image, players, scroll, duration)</code>
-* RunCommandAsNonAdmin
-> Runs a command as if the player was a non-admin
-Usage: <code>_G.Adonis.RunCommandAsNonAdmin(command, plr, ...)</code>
