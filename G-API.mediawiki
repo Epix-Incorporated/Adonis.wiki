@@ -33,7 +33,7 @@ These are all the functions you can use with _G.Adonis. Most of them are self-ex
 |rowspan="2" | Description
 |style="font-size: x-large; padding: 0; vertical-align: middle; height: 1.1em;" | Usage
 |-
-|style="vertical-align: middle; border-top: 1px solid gray;" | Msg4
+|style="vertical-align: middle; border-top: 1px solid gray;" | Some args are optional
 |-
 |CheckAdmin / IsAdmin
 |Checks if a player... is an admin. Obviously.
