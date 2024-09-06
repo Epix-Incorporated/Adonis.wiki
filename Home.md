@@ -4,14 +4,14 @@ Adonis is a community-maintained server management and moderation system created
 
 👉 Refer to the side panel for specific sections/information.
 
-📘 **User Manual:** https://github.com/Sceleratis/Adonis/wiki/User-Manual-&-Feature-Showcase
+📘 **User Manual:** https://github.com/Epix-Incorporated/Adonis/wiki/User-Manual-&-Feature-Showcase
 
 Documentation is currently work-in-progress.
 
-Documentation for the Adonis _G API can be found [here](https://github.com/Sceleratis/Adonis/discussions/603).
+Documentation for the Adonis _G API can be found [here](https://github.com/Epix-Incorporated/Adonis/discussions/603).
 
 ## ⭐ Contributing
-View the contribution guidelines and instructions [here](https://github.com/Sceleratis/Adonis/blob/master/CONTRIBUTING.md) if you'd like to contribute to the Adonis project.
+View the contribution guidelines and instructions [here](https://github.com/Epix-Incorporated/Adonis/blob/master/CONTRIBUTING.md) if you'd like to contribute to the Adonis project.
 
 ## 🔗 Links
 - Adonis Loader: https://www.roblox.com/library/7510622625/Adonis-Loader
