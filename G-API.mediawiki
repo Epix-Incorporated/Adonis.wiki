@@ -36,7 +36,7 @@ These are all the functions you can use with _G.Adonis. Most of them are self-ex
 |style="vertical-align: middle; border-top: 1px solid gray;" | Some arguments are optional.
 |-
 |CheckAdmin / IsAdmin
-|Checks if a player... is an admin. Obviously.
+|Checks if a player is an admin.
 |<code>_G.Adonis.CheckAdmin(player)</code>
 |-
 |CheckBan / IsBanned
